@@ -77,15 +77,14 @@ For context, the PEM electrochemical validation data originates from Pape et al.
 
 If you use this code, please cite the accompanying paper:
 
-> D. Almpantis, H. Wöhlert, M.H. Fouladfar, H. Davidsson, M. Andersson. "Python–Simulink Simulation of DC-Coupled PV–PEM Electrolyzer Systems under Minute-Level Solar Variability." *Manuscript submitted for publication*, 2026.
+> D. Almpantis, H. Wöhlert, M.H. Fouladfar, H. Davidsson, M. Andersson. "Python–Simulink Simulation of DC-Coupled PV–PEM Electrolyzer Systems under Minute-Level Solar Variability." Solar Advances, 2026, https://doi.org/10.1016/j.seja.2026.100149.
 
 ```bibtex
 @misc{Almpantis2026PVPEMSimulink,
   author = {Almpantis, Diamantis and W{\"o}hlert, Hanna and Fouladfar, Mohammad Hossein and Davidsson, Henrik and Andersson, Martin},
   title  = {Python--Simulink Simulation of DC-Coupled PV--PEM Electrolyzer Systems under Minute-Level Solar Variability},
   year   = {2026},
-  note   = {Manuscript submitted for publication},
-  url    = {https://github.com/USERNAME/REPOSITORY}
+  url    = {https://doi.org/10.1016/j.seja.2026.100149}
 }
 ```
 
