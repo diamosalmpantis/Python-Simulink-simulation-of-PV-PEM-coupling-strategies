@@ -89,7 +89,6 @@ If you use this code, please cite the accompanying paper:
 }
 ```
 
-Update the citation above with the final journal, volume, page numbers, and DOI once the manuscript is accepted. Update the `url` field with this repository's actual address.
 
 ## License
 
